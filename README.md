@@ -1,4 +1,4 @@
-# text2sql
+# text to sql agent
 
 [![PyPI version](https://img.shields.io/pypi/v/text2sql-framework.svg)](https://pypi.org/project/text2sql-framework/)
 [![Python versions](https://img.shields.io/pypi/pyversions/text2sql-framework.svg)](https://pypi.org/project/text2sql-framework/)
